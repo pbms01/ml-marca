@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+fontes/
+.DS_Store

@@ -1,0 +1,3 @@
+# Registros e provas são verificados byte a byte: nenhuma conversão de fim de linha.
+*.json -text
+*.ots binary

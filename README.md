@@ -19,6 +19,7 @@ A versão 2027 mantém o princípio da versão 2026 (as duas letras partilham um
 | `tokens/` | `tokens.json` (formato W3C Design Tokens) e `ml-tokens.css` com variáveis CSS. |
 | `scripts/` | `gerar_marca.py`, que gera `svg/` e `png/` a partir da geometria e dos tokens. |
 | `historico/` | Mestres das versões anteriores. |
+| `certificados/` | Registros de emissão e provas OpenTimestamps dos certificados emitidos pela ML, com o roteiro de verificação. |
 
 Versões disponíveis em `svg/`:
 
